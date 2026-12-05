@@ -2,6 +2,10 @@
    Josiah Song — Level Design Portfolio
    The look borrows from the level maps: paper, ink, a lime critical path
    and blue 2D/3D flip markers.
+
+   Each page links this file as style.css?v=N (and site.js?v=N). After changing
+   this file or site.js, raise N on every page so visitors get the new copy
+   right away instead of a cached one.
    ========================================================================== */
 
 :root {
