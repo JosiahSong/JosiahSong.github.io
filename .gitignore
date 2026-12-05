@@ -1,0 +1,8 @@
+# Raw, full-size working files. The site uses the resized copies in assets/img.
+source-material/
+
+# Local editor and OS files
+.claude/settings.local.json
+Thumbs.db
+desktop.ini
+.DS_Store

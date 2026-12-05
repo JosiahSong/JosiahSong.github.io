@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Perspective (WIP) — Josiah Song</title>
+  <meta name="description" content="Work in progress: level design for Page 2, Cubic Caverns, of Perspective, a 2D/3D puzzle platformer in Unreal Engine 5.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html"><strong>Josiah Song</strong><span>Level Designer</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../assets/Josiah_Song_Resume.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Project details (same block on every project page) ============ -->
+    <div class="wrap crumbs"><a href="../index.html">← All work</a></div>
+
+    <section class="wrap project-head" aria-labelledby="title">
+      <div class="badges">
+        <span class="badge wip">Work in progress</span>
+        <span class="badge">Course project · Fall 2026</span>
+      </div>
+      <h1 id="title">Perspective</h1>
+      <p class="tagline">A puzzle platformer where the player flips a pop-up book between 2D and 3D. I'm designing its second level, <strong>Cubic Caverns</strong>.</p>
+    </section>
+
+    <div class="wrap">
+      <dl class="spec">
+        <div><dt>My role</dt><dd>Level Designer</dd></div>
+        <div><dt>My level</dt><dd>Page 2: Cubic Caverns</dd></div>
+        <div><dt>Team</dt><dd>10 people</dd></div>
+        <div><dt>Engine</dt><dd>Unreal Engine 5.8</dd></div>
+        <div><dt>Platform</dt><dd>PC<small>Keyboard &amp; mouse, Xbox controller</small></dd></div>
+        <div><dt>Status</dt><dd>2 of 8 pages built<small>Fall 2026 to present</small></dd></div>
+      </dl>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <ol class="wrap">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#role">My role</a></li>
+        <li><a href="#level">The level</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#next">What's next</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+      </ol>
+    </nav>
+
+    <!-- ============ Overview ============ -->
+    <section class="section wrap" id="overview" aria-labelledby="overview-title">
+      <div class="section-head"><h2 id="overview-title">Overview</h2><span class="label">The game</span></div>
+      <div class="split text-wide">
+        <div class="read">
+          <p>Piovree, a businessman shopping for a last-minute birthday gift, gets pulled into a magical pop-up book. Seen from the side, the book plays like a 2D platformer. With the help of Kamra, a page sprite, the player can tilt the book at any moment, and the same scene becomes a 3D space they can walk around in.</p>
+          <p>Every puzzle is built on that flip. A wall that blocks the way in 2D might be a thin paper cutout in 3D. A bridge that can't be reached in 3D might be easy to cross in 2D. The loop is: spot the problem, flip to the view where it can be solved, then use Kamra (who can be thrown at buttons, minecarts and enemies) to get past it.</p>
+          <p>The game is planned as 8 pages in four themed pairs. Two are built so far: Page 1, a forest tutorial designed by a teammate, and Page 2, my level.</p>
+        </div>
+        <figure class="figure white">
+          <img src="../assets/img/perspective/concept-2d-3d.png" alt="Diagram: on the left, a stick figure between two pillars in a flat 2D view; on the right, the same scene in 3D, showing the pillars and boxes at different depths." width="924" height="381">
+          <figcaption><span class="label">Core idea</span>The same scene in 2D (left) and 3D (right). Diagram from the team's design document.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ My role ============ -->
+    <section class="section wrap" id="role" aria-labelledby="role-title">
+      <div class="section-head"><h2 id="role-title">My role</h2><span class="label">Page 2: Cubic Caverns</span></div>
+      <ul class="contrib">
+        <li>Built the original blockout of the level</li>
+        <li>Designed 3 of the level's 7 puzzles</li>
+        <li>Did most of the asset population and set dressing</li>
+        <li>Pitched mechanic ideas for the level</li>
+        <li>Made all of the level's maps, in side view and top-down</li>
+        <li>Polishing the level now alongside another designer</li>
+      </ul>
+      <div class="todo" style="margin-top:1.25rem">
+        <p>Which 3 puzzles did you design, and which mechanic ideas were yours? Once you tell me, I'll mark them in the puzzle table below and name them here.</p>
+      </div>
+    </section>
+
+    <!-- ============ The level ============ -->
+    <section class="section wrap" id="level" aria-labelledby="level-title">
+      <div class="section-head"><h2 id="level-title">The level</h2><span class="label">Design goal</span></div>
+      <div class="read">
+        <p>Cubic Caverns is an old mine between the forest and Toy Town. Its job in the game is to be the first real test. Page 1 teaches each skill on its own, with a tip for each. Page 2 asks the player to combine the throw and the flip, introduces the first enemy, and asks for the first flips in mid-air.</p>
+        <p>It introduces seven new things: pushing minecarts, grabbing and carrying rocks, the rock enemy, pressure plates, pop-up platforms, falling stalactites and elevators.</p>
+      </div>
+
+      <dl class="stats" style="margin-top:2rem">
+        <div><dt>Unreal units long</dt><dd>~27,000</dd></div>
+        <div><dt>Seconds at full run</dt><dd>~45</dd></div>
+        <div><dt>Sections</dt><dd>3</dd></div>
+        <div><dt>Puzzles</dt><dd>7</dd></div>
+        <div><dt>Scraps (37 in 2D, 40 in 3D)</dt><dd>77</dd></div>
+        <div><dt>Enemies</dt><dd>5</dd></div>
+      </dl>
+
+      <h3 style="margin-top:2.5rem">Puzzle flow</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th scope="col">Section</th><th scope="col">Puzzle</th><th scope="col">What the player does</th><th scope="col">Flip</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="num">1</td><td>Intro</td><td>Walks in through the mine shaft in 2D, then flips to get past a rock pop-up that only blocks the way in 2D.</td><td class="flip">2D → 3D</td></tr>
+            <tr><td class="num">1</td><td>Stalactites</td><td>Throws Kamra at a button at the top of a ramp to drop the stalactites, then uses them as steps across the gap.</td><td class="flip">3D → 2D</td></tr>
+            <tr><td class="num">1</td><td>Minecarts</td><td>Pushes the minecarts into line along their tracks, then hops across them as a flat row.</td><td class="flip">3D → 2D</td></tr>
+            <tr><td class="num">2</td><td>Enemy &amp; pop-up platforms</td><td>Turns the first rock enemy into a rock, carries it to a pressure plate, and climbs the pop-up platforms to the checkpoint.</td><td class="flip">2D / 3D</td></tr>
+            <tr><td class="num">2</td><td>The 2D-only enemy</td><td>Defeats an enemy that only exists in 2D, carries its rock into 3D, and sets it on a plate to start the next platforms.</td><td class="flip">2D → 3D</td></tr>
+            <tr><td class="num">3</td><td>Elevators</td><td>Uses a rock to start the elevators, then jumps from a 2D elevator to a 3D one.</td><td class="flip">2D ↔ 3D</td></tr>
+            <tr><td class="num">3</td><td>Final platforming</td><td>Flips between views in the middle of jumps to get across.</td><td class="flip">2D ↔ 3D</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- ============ Process ============ -->
+    <section class="section wrap" id="process" aria-labelledby="process-title">
+      <div class="section-head"><h2 id="process-title">Process</h2><span class="label">Sketch → blockout → map → build</span></div>
+
+      <ol class="steps">
+        <!-- 01 Sketch -->
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">01</div>
+            <h3>Paper sketches</h3>
+            <p class="label">First pass</p>
+          </div>
+          <div class="step-body">
+            <p class="read">I started on paper with two views of the level. The side view lays out the opening: the stalactites, the minecarts, and every point where the player should flip, marked 2D or 3D. The top-down view shows the same stretch as the player walks it in 3D, with the minecarts numbered on their tracks.</p>
+            <div class="split">
+              <figure class="figure">
+                <img src="../assets/img/perspective/sketch-01.jpg" alt="Pencil sketch titled 2D Cave level Part 1: a side view of the cave with stalactites, minecarts and 2D/3D flip notes, and a second panel showing the exit toward a toy castle." width="1200" height="1600">
+                <figcaption><span class="label">Side view</span>The opening of the level, with a second panel for the exit toward Toy Town.</figcaption>
+              </figure>
+              <figure class="figure">
+                <img src="../assets/img/perspective/sketch-02.jpg" alt="Pencil sketch of the cave level from above: a winding path with 2D and 3D flip notes, three numbered minecarts on tracks, and the end of the level at the top." width="1200" height="1600">
+                <figcaption><span class="label">Top-down view</span>The route as it's walked in 3D, with the numbered minecarts.</figcaption>
+              </figure>
+            </div>
+            <h4>What changed since the sketch</h4>
+            <div class="change">
+              <div><span class="label">Sketch</span>Pushing the carts would make pop-up platforms rise.</div>
+              <div class="arrow" aria-hidden="true">→</div>
+              <div><span class="label">Now</span>The carts are the platforms. Lined up in 3D, they become a flat row to hop across in 2D.</div>
+            </div>
+            <div class="change">
+              <div><span class="label">Sketch</span>The level ended by walking out of the cave toward Toy Town.</div>
+              <div class="arrow" aria-hidden="true">→</div>
+              <div><span class="label">Now</span>A rock mini boss holds the key to the exit, so the page ends on a challenge (still being designed).</div>
+            </div>
+            <div class="todo">
+              <p>Check these two comparisons. Are they right, and do you know why the team made each change? A sentence on the "why" is what makes this section strong.</p>
+            </div>
+          </div>
+        </li>
+
+        <!-- 02 Blockout -->
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">02</div>
+            <h3>Blockout</h3>
+            <p class="label">Nov 19, 2026</p>
+          </div>
+          <div class="step-body">
+            <p class="read">I built the first blockout in Unreal with simple grid-textured shapes, so jump distances and sight lines could be tested before any art went in. Around the minecart puzzle, I started a first pass of set dressing with carts, tracks and crystals.</p>
+            <div class="gallery">
+              <figure>
+                <img src="../assets/img/perspective/blockout-01.jpg" alt="Blockout of the level opening: grey checkered platforms stepping down, dark stalactites, and a minecart." width="1271" height="807" loading="lazy">
+                <figcaption>The opening: steps into the cave, the stalactites and the first minecart.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/perspective/blockout-02.jpg" alt="Blockout of the rock pillar section with an archway in the middle." width="1138" height="807" loading="lazy">
+                <figcaption>The rock pillars and the archway in Section 2.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/perspective/blockout-07.jpg" alt="Minecart puzzle area with three carts on tracks, orange crystals and a cave arch with gems." width="1092" height="850" loading="lazy">
+                <figcaption>The minecart puzzle, with the first set-dressing pass.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/perspective/blockout-08.jpg" alt="An alcove filled with crystals in the blockout, with a checkpoint flag above it." width="955" height="739" loading="lazy">
+                <figcaption>A crystal alcove below the checkpoint.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/perspective/blockout-03.jpg" alt="View from above of thin mine track platforms floating between two tall blocks." width="1402" height="851" loading="lazy">
+                <figcaption>The mine track platforms in Section 3, from above.</figcaption>
+              </figure>
+              <figure>
+                <img src="../assets/img/perspective/blockout-09.jpg" alt="Long view of the middle of the level toward a wooden mine tower at the end." width="1221" height="824" loading="lazy">
+                <figcaption>Looking down the middle of the level toward the mine tower.</figcaption>
+              </figure>
+            </div>
+          </div>
+        </li>
+
+        <!-- 03 Maps -->
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">03</div>
+            <h3>Level maps</h3>
+            <p class="label">Version 4 · Dec 3, 2026</p>
+          </div>
+          <div class="step-body">
+            <p class="read">I made the maps the team uses to read the level, and I update them as it changes. The side view is the 2D route: the lime line is the critical path, the blue labels mark every flip between 2D and 3D, and the yellow notes mark where each tutorial plays. The top-down view shows the same route as the player walks it in 3D.</p>
+            <figure class="figure">
+              <p class="scroll-hint">Scroll sideways, or click to enlarge →</p>
+              <div class="map-scroll">
+                <img src="../assets/img/perspective/cave-map-v4.png" alt="Side-view map of Cubic Caverns: a lime critical path runs left to right over ground, stalactites, minecarts, rock pillars and mine track platforms, with blue 2D and 3D flip labels, a checkpoint flag and tutorial notes." width="5200" height="1067">
+              </div>
+              <figcaption><span class="label">Side view (2D), version 4</span>The full level from start (left) to exit (right), with a legend at the top left.</figcaption>
+            </figure>
+            <figure class="figure">
+              <div class="map-scroll short">
+                <img src="../assets/img/perspective/cave-map-topdown.png" alt="Top-down map of Cubic Caverns showing the 3D route as a lime line through rooms, minecart tracks and floating platforms." width="2044" height="460" loading="lazy">
+              </div>
+              <figcaption><span class="label">Top-down view (3D)</span>The same route seen from above, rotated to run left to right.</figcaption>
+            </figure>
+          </div>
+        </li>
+
+        <!-- 04 Current build -->
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">04</div>
+            <h3>Current build</h3>
+            <p class="label">December 2026</p>
+          </div>
+          <div class="step-body">
+            <div class="todo">
+              <p>Current in-engine screenshots go here. The strongest pair is one spot shown in both views: the same screen in 2D, then flipped to 3D.</p>
+            </div>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ What's next ============ -->
+    <section class="section wrap" id="next" aria-labelledby="next-title">
+      <div class="section-head"><h2 id="next-title">What's next</h2><span class="label">Rest of the semester</span></div>
+      <ul class="checklist read">
+        <li class="done">Blockout of the full route</li>
+        <li class="done">Side and top-down maps (version 4)</li>
+        <li>Finish set dressing across all three sections</li>
+        <li>Design the rock mini boss and the key that opens the exit</li>
+        <li>Replace the placeholder rock enemy with its model</li>
+        <li>Respawn at the checkpoint instead of reloading the level</li>
+        <li>Polish pass with the other level designer</li>
+      </ul>
+    </section>
+
+    <!-- ============ Reflection ============ -->
+    <section class="section wrap" id="reflection" aria-labelledby="reflection-title">
+      <div class="section-head"><h2 id="reflection-title">Reflection</h2><span class="label">So far</span></div>
+      <div class="todo read">
+        <p>Two or three sentences in your own words. For example:</p>
+        <ul>
+          <li>What was hardest about designing for two views at once?</li>
+          <li>What did playtests or team feedback change?</li>
+          <li>What would you do differently on the next page?</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <nav class="pager" aria-label="Projects">
+        <a class="next" href="../index.html"><span class="label">Next</span><strong>All work →</strong></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Josiah Song</span>
+      <nav aria-label="Footer">
+        <a href="../about.html#contact">Contact</a>
+        <a href="https://sin1dor2zan3.itch.io/">itch.io</a>
+        <a href="../assets/Josiah_Song_Resume.pdf">Resume (PDF)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js"></script>
+</body>
+</html>
