@@ -205,6 +205,9 @@ figure { margin: 0; }
 @media (min-width: 860px) { .split { grid-template-columns: repeat(2, minmax(0, 1fr)); } .split.text-wide { grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); } }
 .split > * { min-width: 0; }
 
+/* a 2D shot and its 3D twin, stacked beside the overview text */
+.flip-pair { display: grid; gap: 1rem; }
+
 /* wide level map that scrolls sideways */
 .map-scroll { overflow-x: auto; background: #fff; border-bottom: 1px solid var(--rule); scrollbar-color: var(--ink-2) var(--paper-2); }
 .map-scroll img { width: auto; max-width: none; height: clamp(260px, 42vw, 520px); cursor: zoom-in; }

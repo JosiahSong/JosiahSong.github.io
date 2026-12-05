@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/style.css?v=2">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -68,10 +68,16 @@
           <p>Every puzzle is built on that flip. A wall that blocks the way in 2D might be a thin paper cutout in 3D. A bridge that can't be reached in 3D might be easy to cross in 2D. The loop is: spot the problem, flip to the view where it can be solved, then use Kamra (who can be thrown at buttons, minecarts and enemies) to get past it.</p>
           <p>The game is planned as 8 pages in four themed pairs. Two are built so far: Page 1, a forest tutorial designed by a teammate, and Page 2, my level.</p>
         </div>
-        <figure class="figure white">
-          <img src="../assets/img/perspective/concept-2d-3d.png" alt="Diagram: on the left, a stick figure between two pillars in a flat 2D view; on the right, the same scene in 3D, showing the pillars and boxes at different depths." width="924" height="381">
-          <figcaption><span class="label">Core idea</span>The same scene in 2D (left) and 3D (right). Diagram from the team's design document.</figcaption>
-        </figure>
+        <div class="flip-pair">
+          <figure class="figure">
+            <img src="../assets/img/perspective/play-carts-2d.jpg" alt="Gameplay in 2D: Piovree stands on a mine track facing a minecart loaded with a large orange crystal. A dialogue box reads: These old minecarts are in the way." width="1369" height="849">
+            <figcaption><span class="label">2D</span>From the side, the minecarts line up into one wall. "These old minecarts are in the way."</figcaption>
+          </figure>
+          <figure class="figure">
+            <img src="../assets/img/perspective/play-carts-3d.jpg" alt="The same spot in 3D: three minecarts holding crystals sit on three separate parallel tracks, with Piovree and Kamra standing between them." width="1376" height="835">
+            <figcaption><span class="label">3D, same spot</span>Flipped, the "wall" is three carts on three separate tracks, each one pushable. This is the minecart puzzle I designed.</figcaption>
+          </figure>
+        </div>
       </div>
     </section>
 
@@ -269,8 +275,16 @@
               <img src="../assets/img/perspective/current-section1-editor.webp" alt="Editor view of Section 1 from the entrance to the minecart area, dressed with crystals, rocks, stalactites and orange minecarts, with red outline boxes extending toward the 2D camera." width="1145" height="474" loading="lazy">
               <figcaption><span class="label">December · In engine</span>Section 1, from the entrance (left) to the minecart puzzle. The red outlines are the 2D collision volumes, which stretch toward the camera so the world plays flat in 2D.</figcaption>
             </figure>
-            <div class="todo">
-              <p>Still wanted: one spot shown in both views, the same screen in 2D and then flipped to 3D. That pair explains the game faster than any paragraph.</p>
+            <h4>In play: the same spot in both views</h4>
+            <div class="split">
+              <figure class="figure">
+                <img src="../assets/img/perspective/play-cart-2d.jpg" alt="Gameplay in 2D: Piovree walks along a mine track toward a minecart full of orange bricks, with a wooden track stand to the right. The HUD shows Scraps: 109 and a 2D mode icon." width="1374" height="841" loading="lazy">
+                <figcaption><span class="label">In game · 2D</span>A minecart on the track, seen from the side.</figcaption>
+              </figure>
+              <figure class="figure">
+                <img src="../assets/img/perspective/play-cart-3d.jpg" alt="The same area in 3D: the minecart full of orange bricks sits on its track to the left, and an open checkered floor stretches ahead of Piovree toward more track and barrels." width="1361" height="729" loading="lazy">
+                <figcaption><span class="label">In game · 3D</span>The same cart after the flip. The track runs off to the side and the floor opens up into a room.</figcaption>
+              </figure>
             </div>
           </div>
         </li>
@@ -317,6 +331,6 @@
     </div>
   </footer>
 
-  <script src="../assets/js/site.js?v=2"></script>
+  <script src="../assets/js/site.js?v=3"></script>
 </body>
 </html>

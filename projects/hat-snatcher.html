@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hat Snatcher — Josiah Song</title>
+  <meta name="description" content="Level design for Hat Snatcher, a Unity adventure game: a magical forest with branching exploration paths, environmental obstacles and visual landmarks, designed by Josiah Song.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css?v=3">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="wordmark" href="../index.html"><strong>Josiah Song</strong><span>Level Designer</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="../index.html">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../assets/Josiah_Song_Resume.pdf">Resume</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ Project details (same block on every project page) ============ -->
+    <div class="wrap crumbs"><a href="../index.html">← All work</a></div>
+
+    <section class="wrap project-head" aria-labelledby="title">
+      <div class="badges">
+        <span class="badge">Released · Free on itch.io</span>
+        <span class="badge">Course project · Spring 2026</span>
+      </div>
+      <h1 id="title">Hat Snatcher</h1>
+      <p class="tagline">A fox stole your hat. Play as a gnome and get it back through a magical forest of glowing mushrooms. I designed the forest.</p>
+      <div class="btn-row" style="margin-top:1.5rem">
+        <a class="btn" href="https://sin1dor2zan3.itch.io/hat-snatcher">Play in your browser on itch.io</a>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <dl class="spec">
+        <div><dt>My role</dt><dd>Game &amp; Level Designer</dd></div>
+        <div><dt>My work</dt><dd>The 3D forest environment and its layout</dd></div>
+        <div><dt>Team</dt><dd>5 people</dd></div>
+        <div><dt>Engine</dt><dd>Unity</dd></div>
+        <div><dt>Platform</dt><dd>Windows, macOS, browser</dd></div>
+        <div><dt>Timeline</dt><dd>Feb–Mar 2026</dd></div>
+      </dl>
+    </div>
+
+    <nav class="toc" aria-label="On this page">
+      <ol class="wrap">
+        <li><a href="#overview">Overview</a></li>
+        <li><a href="#role">My role</a></li>
+        <li><a href="#level">The level</a></li>
+        <li><a href="#process">Process</a></li>
+        <li><a href="#reflection">Reflection</a></li>
+      </ol>
+    </nav>
+
+    <!-- ============ Overview ============ -->
+    <section class="section wrap" id="overview" aria-labelledby="overview-title">
+      <div class="section-head"><h2 id="overview-title">Overview</h2><span class="label">The game</span></div>
+      <div class="split text-wide">
+        <div class="read">
+          <p>Hat Snatcher is a short 3D adventure game. A mischievous fox has stolen the player's hat, and the player, a gnome, has to cross a magical forest of glowing mushrooms to get it back while avoiding the fox that guards it.</p>
+          <p>The game takes place in that forest, so the level carries the experience. It has to give the player room to explore while keeping them moving toward the fox.</p>
+        </div>
+        <figure class="figure">
+          <img src="../assets/img/hat-snatcher/overview-01.jpg" alt="Unity editor view from above of the walled forest level: trees, a large red tree stump, scattered glowing mushrooms in pink, blue, purple and white, and a narrow path at the far end." width="1171" height="590">
+          <figcaption><span class="label">In Unity</span>The forest from above, with the narrow obstacle path at the far end.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ============ My role ============ -->
+    <section class="section wrap" id="role" aria-labelledby="role-title">
+      <div class="section-head"><h2 id="role-title">My role</h2><span class="label">Game &amp; Level Designer</span></div>
+      <ul class="contrib">
+        <li>Designed the 3D fantasy forest environment in Unity</li>
+        <li>Laid out branching exploration paths through the forest</li>
+        <li>Placed the environmental obstacles and interactive gameplay spaces</li>
+        <li>Used environmental cues and visual landmarks to guide the player</li>
+        <li>Worked with the team to meet milestones and deliver playable builds</li>
+      </ul>
+      <p class="read" style="margin-top:1.5rem">The rest of the team covered programming, art and project management.</p>
+    </section>
+
+    <!-- ============ The level ============ -->
+    <section class="section wrap" id="level" aria-labelledby="level-title">
+      <div class="section-head"><h2 id="level-title">The level</h2><span class="label">Design focus</span></div>
+      <div class="read">
+        <p>My work focused on three things: how the player finds their way, what they discover along the way, and the pacing of the trip from start to finish.</p>
+      </div>
+
+      <ol class="rooms" style="margin-top:2rem">
+        <li class="room">
+          <div class="shot">
+            <img src="../assets/img/hat-snatcher/forest-01.jpg" alt="Close view of the forest floor: dark green trees, red roots, and glowing mushrooms in white, pink, blue and purple." width="462" height="390" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="stage">1</span>
+            <h3>Navigation</h3>
+            <p>Environmental cues and visual landmarks guide the player through the trees toward the fox.</p>
+          </div>
+        </li>
+        <li class="room">
+          <div class="shot">
+            <img src="../assets/img/hat-snatcher/overview-01.jpg" alt="The forest from above, showing open ground between the trees and a large tree stump near the middle." width="1171" height="590" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="stage">2</span>
+            <h3>Discovery</h3>
+            <p>Branching paths give the player choices about where to go, which rewards exploring the forest instead of running straight through it.</p>
+          </div>
+        </li>
+        <li class="room">
+          <div class="shot">
+            <img src="../assets/img/hat-snatcher/obstacles-01.jpg" alt="A narrow path lined with red obstacles: swinging bars and posts spaced along the route, with glowing pink mushrooms between them." width="922" height="290" loading="lazy">
+          </div>
+          <div class="body">
+            <span class="stage">3</span>
+            <h3>Pacing</h3>
+            <p>Environmental obstacles break up the trip, including a narrow path lined with hazards.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ Process ============ -->
+    <section class="section wrap" id="process" aria-labelledby="process-title">
+      <div class="section-head"><h2 id="process-title">Process</h2><span class="label">Layout → build → playable builds</span></div>
+      <ol class="steps">
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">01</div>
+            <h3>Layout</h3>
+            <p class="label">Paths and spaces</p>
+          </div>
+          <div class="step-body">
+            <p class="read">I planned the level's layout around exploration: branching paths through the forest, the obstacles along them, and the interactive spaces where the gameplay happens.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">02</div>
+            <h3>Build in Unity</h3>
+            <p class="label">Environment</p>
+          </div>
+          <div class="step-body">
+            <p class="read">I built the forest environment in Unity, balancing navigation, discovery and pacing as the space came together.</p>
+          </div>
+        </li>
+        <li class="step">
+          <div class="step-meta">
+            <div class="step-num">03</div>
+            <h3>Milestones</h3>
+            <p class="label">Feb–Mar 2026</p>
+          </div>
+          <div class="step-body">
+            <p class="read">Working with a multidisciplinary team, we hit the project's milestones and delivered playable builds along the way, ending with the release on itch.io.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- ============ Reflection ============ -->
+    <section class="section wrap" id="reflection" aria-labelledby="reflection-title">
+      <div class="section-head"><h2 id="reflection-title">Reflection</h2><span class="label">Looking back</span></div>
+      <div class="todo read">
+        <p>Two or three sentences in your own words: what you learned designing this forest, or what you would change now.</p>
+      </div>
+    </section>
+
+    <div class="wrap">
+      <nav class="pager" aria-label="Projects">
+        <a class="prev" href="ages-and-stages.html"><span class="label">Previous</span><strong>← Ages &amp; Stages</strong></a>
+        <a class="next" href="../index.html"><span class="label">Next</span><strong>All work →</strong></a>
+      </nav>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© <span data-year>2026</span> Josiah Song</span>
+      <nav aria-label="Footer">
+        <a href="../about.html#contact">Contact</a>
+        <a href="https://sin1dor2zan3.itch.io/">itch.io</a>
+        <a href="../assets/Josiah_Song_Resume.pdf">Resume (PDF)</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="../assets/js/site.js?v=3"></script>
+</body>
+</html>
