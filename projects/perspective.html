@@ -80,7 +80,7 @@
       <div class="section-head"><h2 id="role-title">My role</h2><span class="label">Page 2: Cubic Caverns</span></div>
       <ul class="contrib">
         <li>Built the original blockout of the level</li>
-        <li>Designed 3 of the level's 7 puzzles: the stalactites, the minecarts and the 2D-only enemy</li>
+        <li>Designed 5 of the level's 7 puzzles: the intro, the stalactites, the minecarts, the first enemy and pop-up platforms, and the 2D-only enemy</li>
         <li>Pitched three of its mechanics: pushing objects, falling stalactites and pressure plates</li>
         <li>Did most of the asset population and set dressing</li>
         <li>Made all of the level's maps, in side view and top-down</li>
@@ -113,10 +113,10 @@
             <tr><th scope="col">Section</th><th scope="col">Puzzle</th><th scope="col">What the player does</th><th scope="col">Flip</th></tr>
           </thead>
           <tbody>
-            <tr><td class="num">1</td><td>Intro</td><td>Walks in through the mine shaft in 2D, then flips to get past a rock pop-up that only blocks the way in 2D.</td><td class="flip">2D → 3D</td></tr>
+            <tr><td class="num">1</td><td>Intro <span class="mine">Mine</span></td><td>Walks in through the mine shaft in 2D, then flips to get past a rock pop-up that only blocks the way in 2D.</td><td class="flip">2D → 3D</td></tr>
             <tr><td class="num">1</td><td>Stalactites <span class="mine">Mine</span></td><td>Throws Kamra at a button at the top of a ramp to drop the stalactites, then uses them as steps across the gap.</td><td class="flip">3D → 2D</td></tr>
             <tr><td class="num">1</td><td>Minecarts <span class="mine">Mine</span></td><td>Pushes the minecarts into line along their tracks, then hops across them as a flat row.</td><td class="flip">3D → 2D</td></tr>
-            <tr><td class="num">2</td><td>Enemy &amp; pop-up platforms</td><td>Turns the first rock enemy into a rock, carries it to a pressure plate, and climbs the pop-up platforms to the checkpoint.</td><td class="flip">2D / 3D</td></tr>
+            <tr><td class="num">2</td><td>Enemy &amp; pop-up platforms <span class="mine">Mine</span></td><td>Turns the first rock enemy into a rock, carries it to a pressure plate, and climbs the pop-up platforms to the checkpoint.</td><td class="flip">2D / 3D</td></tr>
             <tr><td class="num">2</td><td>The 2D-only enemy <span class="mine">Mine</span></td><td>Defeats an enemy that only exists in 2D, carries its rock into 3D, and sets it on a plate to start the next platforms.</td><td class="flip">2D → 3D</td></tr>
             <tr><td class="num">3</td><td>Elevators</td><td>Uses a rock to start the elevators, then jumps from a 2D elevator to a 3D one.</td><td class="flip">2D ↔ 3D</td></tr>
             <tr><td class="num">3</td><td>Final platforming</td><td>Flips between views in the middle of jumps to get across.</td><td class="flip">2D ↔ 3D</td></tr>
@@ -242,8 +242,8 @@
           <div class="step-body">
             <p class="read">Since the blockout, I've dressed most of the level: crystals and ore in the walls, lanterns, minecarts and tracks, and the mine tower with its elevators. The shape of the level held up, so the work went into making each section read as part of an old mine.</p>
             <figure class="figure">
-              <img src="../assets/img/perspective/current-intro-3d.webp" alt="In-game screenshot in 3D: Piovree walks along a checkered stone path in the dark cave, past purple crystals, a black rock and a lantern, toward a minecart track and a figure in the distance. The HUD shows Scraps: 109 and a 3D mode icon." width="1210" height="530">
-              <figcaption><span class="label">In game, 3D view</span>The intro area in the current build.</figcaption>
+              <img src="../assets/img/perspective/current-intro-3d.webp" alt="Engine screenshot in the 3D view: Piovree on a checkered stone path in the dark cave, past purple crystals, a black rock and a lantern, toward a minecart track and a figure in the distance. The HUD shows Scraps: 109 and a 3D mode icon." width="1210" height="530">
+              <figcaption><span class="label">December · In engine, 3D view</span>The level in its current state, with set dressing and lighting.</figcaption>
             </figure>
 
             <h4>Blockout vs. now</h4>
@@ -254,7 +254,7 @@
               </figure>
               <figure class="figure">
                 <img src="../assets/img/perspective/current-section2-editor.webp" alt="The same rock pillar section now set dressed, with carved rock pillars, crystals in an alcove, and the mine tower on the right." width="893" height="439" loading="lazy">
-                <figcaption><span class="label">December · Set dressed</span>The same section with rock pillars, crystals and props.</figcaption>
+                <figcaption><span class="label">December · In engine</span>The same section, set dressed with rock pillars, crystals and props.</figcaption>
               </figure>
               <figure class="figure">
                 <img src="../assets/img/perspective/blockout-03.jpg" alt="Blockout of the mine track platforms in Section 3, seen from above." width="1402" height="851" loading="lazy">
@@ -262,12 +262,12 @@
               </figure>
               <figure class="figure">
                 <img src="../assets/img/perspective/current-section3-editor.webp" alt="Section 3 now: a yellow elevator tower beside the mine track platforms, with crates and minecarts on top." width="1169" height="476" loading="lazy">
-                <figcaption><span class="label">December · Set dressed</span>Section 3 with the elevator tower and mine track platforms.</figcaption>
+                <figcaption><span class="label">December · In engine</span>Section 3, set dressed, with the elevator tower and mine track platforms.</figcaption>
               </figure>
             </div>
             <figure class="figure">
               <img src="../assets/img/perspective/current-section1-editor.webp" alt="Editor view of Section 1 from the entrance to the minecart area, dressed with crystals, rocks, stalactites and orange minecarts, with red outline boxes extending toward the 2D camera." width="1145" height="474" loading="lazy">
-              <figcaption><span class="label">December · Editor view</span>Section 1, from the entrance (left) to the minecart puzzle. The red outlines are the 2D collision volumes, which stretch toward the camera so the world plays flat in 2D.</figcaption>
+              <figcaption><span class="label">December · In engine</span>Section 1, from the entrance (left) to the minecart puzzle. The red outlines are the 2D collision volumes, which stretch toward the camera so the world plays flat in 2D.</figcaption>
             </figure>
             <div class="todo">
               <p>Still wanted: one spot shown in both views, the same screen in 2D and then flipped to 3D. That pair explains the game faster than any paragraph.</p>
@@ -294,13 +294,8 @@
     <!-- ============ Reflection ============ -->
     <section class="section wrap" id="reflection" aria-labelledby="reflection-title">
       <div class="section-head"><h2 id="reflection-title">Reflection</h2><span class="label">So far</span></div>
-      <div class="todo read">
-        <p>Two or three sentences in your own words. For example:</p>
-        <ul>
-          <li>What was hardest about designing for two views at once?</li>
-          <li>What did playtests or team feedback change?</li>
-          <li>What would you do differently on the next page?</li>
-        </ul>
+      <div class="read">
+        <p>Making levels for a game that switches between 2D and 3D is challenging, but it also teaches me more. It has pushed me to think outside the box a lot more and to create new experiences for the player.</p>
       </div>
     </section>
 
