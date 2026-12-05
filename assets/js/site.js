@@ -2,7 +2,7 @@
 
 // Lightbox: click any image in a figure, gallery or map to see it full size.
 (function () {
-  const images = document.querySelectorAll('.figure img, .gallery img, .map-scroll img');
+  const images = document.querySelectorAll('.figure img, .gallery img, .map-scroll img, .room .shot img');
   if (!images.length) return;
 
   const box = document.createElement('div');

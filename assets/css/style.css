@@ -226,6 +226,17 @@ figure { margin: 0; }
 .change .arrow { display: grid; place-items: center; font: 700 1.25rem var(--font-mono); color: var(--flip); background: none; border: 0; padding: 0; }
 .change .label { display: block; margin-bottom: .25rem; }
 
+/* ---------- room / area cards ---------- */
+.rooms { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); list-style: none; padding: 0; margin: 0; }
+.room { background: var(--card); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; }
+.room .shot { aspect-ratio: 16 / 9; background: var(--paper-2); display: grid; place-items: center; overflow: hidden; }
+.room .shot img { width: 100%; height: 100%; object-fit: cover; cursor: zoom-in; }
+.room .shot.empty { border-bottom: 2px dashed var(--signal); font: 500 .75rem var(--font-mono); color: var(--signal); text-transform: uppercase; letter-spacing: .08em; }
+.room .body { padding: 1rem 1.15rem 1.2rem; }
+.room h3 { margin-bottom: .3rem; }
+.room p { margin: 0; color: var(--ink-2); font-size: .95rem; }
+.room .stage { font: 700 2rem/1 var(--font-display); color: var(--path-ink); float: right; margin-left: .5rem; }
+
 /* ---------- stats ---------- */
 .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 1px; background: var(--rule); border: 1px solid var(--rule); border-radius: var(--radius); overflow: hidden; margin: 0; }
 .stats div { background: var(--card); padding: 1.1rem 1.2rem; }
